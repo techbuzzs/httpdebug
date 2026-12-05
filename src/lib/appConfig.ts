@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
-  DEFAULT_THEME: "paper-light" as Theme,
+  APP_ID: "70",
+  APP_SLUG: "httpdebug",
+  APP_NAME: "HTTP, CORS & CSP Header Lab",
+  APP_SHORT_NAME: "HTTPDebug",
+  APP_TAGLINE: "Diagnose CORS errors, build Content-Security-Policy headers, and search all HTTP status codes offline.",
+  CATEGORY: "study",
+  DEFAULT_THEME: "terminal-dark" as Theme,
 };

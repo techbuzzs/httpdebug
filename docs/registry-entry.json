@@ -1,0 +1,21 @@
+{
+  "id": "70",
+  "slug": "httpdebug",
+  "name": "HTTP, CORS & CSP Header Lab",
+  "tagline": "Diagnose CORS errors, build Content-Security-Policy headers, and search all HTTP status codes offline.",
+  "category": "study",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://httpdebug.004044.xyz",
+  "secondaryUrl": "https://httpdebug.004044.xyz",
+  "related": [
+    "66",
+    "62",
+    "39"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
